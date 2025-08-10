@@ -1,1 +1,1 @@
-print("logearse v2")
+print("logearse v2 aregalg=d")
